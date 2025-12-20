@@ -1,5 +1,6 @@
 # 🚀 Plataforma Full-Stack de Monitoramento Climático
 
+
 ste repositório contém uma aplicação full-stack focada na construção de um sistema de monitoramento climático distribuído, com pipeline de dados em tempo quase real, arquitetura orientada a eventos e insights gerados por IA.
 O projeto foi desenvolvido com foco em arquitetura, integração entre múltiplas linguagens, boas práticas e escalabilidade, servindo como um case completo de engenharia de software.
 
